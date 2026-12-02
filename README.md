@@ -1,7 +1,6 @@
 # Proyecto Pokémon: mapas de Kohonen
 
 **Sofía Muñiz Garzón (9400632)**  
-**Alberto Caballero Lorente (9003606)**
 
 Repositorio: [Pokemon-Kohonen](https://github.com/sofiamgarz/Pokemon-Kohonen).
 
